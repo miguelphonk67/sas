@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="${mod_license}"
+# Si el cliente no tiene el mismo mod/version, no puede entrar al server
+displayTest="MATCH_VERSION"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+description='''Utilidades del server. Incluye /ragelock (bloquea Escape, Alt+F4 y el cierre de ventana), verificacion anticheat del cliente, guard anti-inyeccion y whitelist de mods.'''
+
+[[dependencies.${mod_id}]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.10,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="melicore"
+mandatory=true
+versionRange="[1.0.0,)"
+ordering="NONE"
+side="SERVER"
